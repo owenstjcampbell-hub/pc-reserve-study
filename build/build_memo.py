@@ -7,8 +7,12 @@ with open("output/_summary.json") as f:
     s = json.load(f)
 
 def k(v):
-    """Format a dollar amount as $X,XXX (in thousands)."""
-    return f"${round(v/1e3):,.0f}"
+    """Format a value that is already denominated in $ thousands.
+
+    The CAS Schedule P source data is reported in thousands of dollars, so
+    we display the numbers as-is. Column headers and intro text label the unit.
+    """
+    return f"${v:,.0f}"
 
 # Per-AY table rows
 per_ay = s["per_ay"]
@@ -23,7 +27,7 @@ for r in per_ay:
     )
 per_ay_rows = "\n    ".join(rows)
 
-with open("memo_template.html") as f:
+with open("build/memo_template.html") as f:
     html = f.read()
 
 p = s["percentiles"]
