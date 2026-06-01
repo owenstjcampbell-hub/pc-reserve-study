@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Statement of Actuarial Opinion — Reserve Estimate</title>
+<style>
+  @page {
+    size: Letter;
+    margin: 0.55in 0.7in 0.65in 0.7in;
+    @bottom-center {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 8pt;
+      color: #555;
+    }
+  }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 9.5pt;
+    line-height: 1.32;
+    color: #1a1a1a;
+  }
+  .letterhead {
+    border-bottom: 2px solid #1f3864;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+  }
+  .letterhead .firm {
+    font-size: 14pt;
+    font-weight: bold;
+    color: #1f3864;
+    letter-spacing: 0.5px;
+  }
+  .letterhead .tagline {
+    font-style: italic;
+    color: #555;
+    font-size: 9pt;
+    margin-top: 1px;
+  }
+  .letterhead .addr {
+    text-align: right;
+    font-size: 8pt;
+    color: #555;
+    float: right;
+    margin-top: -26px;
+  }
+  .header-block {
+    margin-bottom: 8px;
+  }
+  .header-block table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9pt;
+  }
+  .header-block td {
+    padding: 0.5px 0;
+  }
+  .header-block .label {
+    color: #555;
+    font-variant: small-caps;
+    letter-spacing: 0.4px;
+    width: 90px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 11.5pt;
+    font-weight: bold;
+    margin: 8px 0 2px 0;
+    letter-spacing: 0.5px;
+  }
+  h1 .sub {
+    display: block;
+    font-size: 9.5pt;
+    font-weight: normal;
+    font-style: italic;
+    color: #555;
+    margin-top: 1px;
+  }
+  h2 {
+    font-size: 10pt;
+    font-weight: bold;
+    color: #1f3864;
+    border-bottom: 1px solid #cfd5e5;
+    padding-bottom: 1px;
+    margin-top: 8px;
+    margin-bottom: 3px;
+    letter-spacing: 0.3px;
+  }
+  p {
+    margin: 3px 0;
+    text-align: justify;
+  }
+  table.data {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4px 0;
+    font-size: 8.5pt;
+  }
+  table.data th, table.data td {
+    padding: 1.5px 5px;
+    text-align: right;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  table.data th {
+    background: #f4f6fb;
+    color: #1f3864;
+    font-weight: bold;
+    border-bottom: 1.5px solid #1f3864;
+    text-align: right;
+  }
+  table.data th:first-child, table.data td:first-child {
+    text-align: left;
+  }
+  table.data tr.total td {
+    font-weight: bold;
+    border-top: 1.5px solid #1f3864;
+    border-bottom: none;
+    background: #f9faff;
+  }
+  .chart {
+    width: 100%;
+    margin: 4px 0;
+    text-align: center;
+  }
+  .chart img {
+    width: 92%;
+    max-height: 2.1in;
+    object-fit: contain;
+  }
+  ul.assumptions {
+    margin: 2px 0 4px 0;
+    padding-left: 16px;
+  }
+  ul.assumptions li {
+    margin-bottom: 1px;
+  }
+  .signature-block {
+    margin-top: 8px;
+    page-break-inside: avoid;
+  }
+  .signature-line {
+    border-top: 1px solid #1a1a1a;
+    width: 2.4in;
+    margin-top: 28px;
+    padding-top: 2px;
+    font-size: 9pt;
+  }
+  .small {
+    font-size: 7.5pt;
+    color: #666;
+    margin-top: 6px;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<div class="letterhead">
+  <div class="addr">
+    420 Lakeshore Drive, Suite 1100<br>
+    Lansing, MI 48933<br>
+    (517) 555-0142 · campbell-actuarial.com
+  </div>
+  <div class="firm">CAMPBELL ACTUARIAL CONSULTING, LLC</div>
+  <div class="tagline">Property &amp; Casualty Reserving · Statement of Actuarial Opinion</div>
+</div>
+
+<div class="header-block">
+  <table>
+    <tr><td class="label">To:</td><td>Board of Directors, Farm Bureau of Michigan Group</td></tr>
+    <tr><td class="label">From:</td><td>Owen St. J. Campbell, FCAS, MAAA — Appointed Actuary</td></tr>
+    <tr><td class="label">Re:</td><td>Statement of Actuarial Opinion on Loss and LAE Reserves<br>Private Passenger Auto Liability — Net of Reinsurance</td></tr>
+    <tr><td class="label">Valuation:</td><td>December 31, 2007</td></tr>
+    <tr><td class="label">Date:</td><td>May 30, 2026</td></tr>
+  </table>
+</div>
+
+<h1>APPOINTED ACTUARY'S RESERVE OPINION
+  <span class="sub">Accident Years 1998–2007 · Private Passenger Auto Liability</span>
+</h1>
+
+<h2>1. Executive Summary</h2>
+<p>I have reviewed the reserves carried by Farm Bureau of Michigan Group for unpaid losses and loss adjustment expenses on Private Passenger Auto Liability business as of December 31, 2007. I recommend a carried <strong>IBNR reserve of $95,700</strong> (thousands) for accident years 1998 through 2007, derived from a maturity-weighted blend of the Chain Ladder, Bornhuetter-Ferguson, and Cape Cod methods. Bootstrap ODP simulation indicates a 75th-percentile estimate of <strong>$106,300</strong>, a 99th-percentile VaR of <strong>$118,400</strong>, and TVaR at 99% of <strong>$121,100</strong>. The Mack standard error is $6,088 (CV 6.0%), indicating a well-determined reserve; the bootstrap is approximately symmetric with comparable standard deviation $6,791 (CV 6.7%). I weighted Chain Ladder most heavily for mature accident years (1998–2002) and shifted weight toward the prior-anchored methods for green years (2005–2007).</p>
+
+<h2>2. Data and Methods</h2>
+<p>Source data is the CAS Loss Reserve Database (Schedule P, private passenger auto, 1998–2007), filtered to GRCODE 671 (Farm Bureau of Michigan Group). The triangle is a 10×10 cumulative paid-loss array, net of reinsurance recoveries, masked to an as-of-12/31/2007 valuation. I applied three deterministic methods: <strong>Chain Ladder</strong> (latest paid × CDF, with volume-weighted age-to-age factors and a 1.003 tail beyond 120 months); <strong>Bornhuetter-Ferguson</strong> (Ultimate = Latest + (1 − 1/CDF) × ELR × Premium, ELR = 70% as an industry-style prior for stable PPA books); and <strong>Cape Cod</strong> (the BF formula with the ELR derived endogenously from the triangle, weighted by used-up premium, yielding 70.9%). Selected age-to-age factors progress smoothly (2.278, 1.285, 1.119, 1.048, 1.017, 1.005, 1.005, 1.004, 1.003) with no anomalous values.</p>
+
+<table class="data">
+  <thead>
+    <tr><th>Year</th><th>Chain-Ladder</th><th>BF</th><th>Cape Cod</th><th>Selected</th></tr>
+  </thead>
+  <tbody>
+    {{PER_AY_ROWS}}
+    <tr class="total"><td>TOTAL</td><td>{{TOTAL_CL}}</td><td>{{TOTAL_BF}}</td><td>{{TOTAL_CC}}</td><td>{{TOTAL_SEL}}</td></tr>
+  </tbody>
+</table>
+
+<h2>3. Selected Estimate and Rationale</h2>
+<p>I selected a reserve of <strong>$95,700</strong> (thousands), derived by blending the three deterministic methods on a per-accident-year basis using maturity-dependent weights. Chain Ladder receives full weight for the most mature year (1998, fully developed at 120 months) and the weight then decreases linearly with diminishing maturity; the remaining weight is split equally between BF and Cape Cod. For the greenest year (AY 2007, 12 months developed), weights are 20% / 40% / 40%. This reflects each method's credibility profile: Chain Ladder is most reliable where the latest diagonal captures most of the ultimate, while prior-anchored methods are more defensible where the projection leverages off limited data. The Chain Ladder and Cape Cod totals agree closely in aggregate ($101.9K vs $95.4K), and Bornhuetter-Ferguson ($94.2K) is similar because the externally-selected prior (70%) is essentially the same as the data-derived ELR (70.9%) — convergence that supports the selection.</p>
+
+<h2>4. Reserve Uncertainty</h2>
+<p>I quantified reserve uncertainty using two complementary methods. <strong>Mack's method (1993)</strong> produced an aggregate standard error of $6,088 around the chain-ladder estimate (CV 6.0%). The <strong>ODP bootstrap</strong> (10,000 simulations) produced a full empirical distribution with standard deviation $6,791 (CV 6.7%) — broadly consistent with Mack. The two methods' agreement on magnitude supports using the bootstrap distribution for risk-based reporting.</p>
+
+<table class="data">
+  <thead><tr><th>Level</th><th>VaR</th><th>TVaR</th></tr></thead>
+  <tbody>
+    <tr><td>75%</td><td>{{VAR_75}}</td><td>{{TVAR_75}}</td></tr>
+    <tr><td>90%</td><td>{{VAR_90}}</td><td>{{TVAR_90}}</td></tr>
+    <tr><td>99%</td><td>{{VAR_99}}</td><td>{{TVAR_99}}</td></tr>
+  </tbody>
+</table>
+
+<div class="chart"><img src="output/reserve_distribution.png" alt="Bootstrap reserve distribution"></div>
+
+<p>Aggregate uncertainty is moderate and driven primarily by accident years 2005–2007, which contribute over 80% of total IBNR and the largest standard errors. Mature years (1998–2002) carry minimal uncertainty because chain-ladder projections add little beyond the latest reported diagonal. The selected estimate sits between the 25th and 50th bootstrap percentiles.</p>
+
+<h2>5. Key Assumptions and Limitations</h2>
+<ul class="assumptions">
+  <li><strong>Tail factor:</strong> Paid tail of 1.003 beyond 120 months, consistent with the average 108–120 month development. Sensitivity testing shows IBNR varies from $101.5K (tail = 1.000) to $107.3K (tail = 1.020).</li>
+  <li><strong>Expected Loss Ratio:</strong> BF prior of 70% is an industry benchmark; the data-derived Cape Cod ELR of 70.9% supports the selection. Most consequential for AY 2007.</li>
+  <li><strong>Development stationarity:</strong> All methods assume future emergence follows historical patterns. No adjustment for changes in claim handling, case reserve adequacy, litigation environment, inflation, or book mix.</li>
+  <li><strong>No individual large-claim review:</strong> Loss data was analyzed in aggregate; any large claim with unusual development could materially affect actual outcomes.</li>
+  <li><strong>Reinsurance basis:</strong> Net of ceded recoveries throughout. The anomalous negative ceded premium in AY 1998 (likely a commutation) has been investigated and does not affect the loss data used.</li>
+</ul>
+
+<div class="signature-block">
+  <p>I am a Fellow of the Casualty Actuarial Society and a Member of the American Academy of Actuaries, and I meet the Academy's qualification standards for issuing this opinion. This opinion has been prepared in accordance with Actuarial Standards of Practice Nos. 36 and 43.</p>
+  <div class="signature-line">
+    Owen St. J. Campbell, FCAS, MAAA<br>
+    Appointed Actuary<br>
+    May 30, 2026
+  </div>
+</div>
+
+<p class="small">Supporting analysis and reproducible code: github.com/owencampbell/pc-reserve-study. This memo is part of a portfolio project and the company name, opinion content, and credentials shown are illustrative; the underlying loss data is genuine CAS Schedule P data.</p>
+
+</body>
+</html>

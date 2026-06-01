@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+chainladder>=0.8.18
+matplotlib>=3.7
+streamlit>=1.28
+plotly>=5.17
+jupyter>=1.0
