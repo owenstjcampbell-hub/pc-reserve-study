@@ -96,6 +96,3 @@ This is a portfolio project. The appointed-actuary opinion language is illustrat
 
 Meyers, Glenn G., and Peng Shi. 2011. "Loss Reserving Data Pulled From NAIC Schedule P." Casualty Actuarial Society. https://www.casact.org/research/reserve_data
 
-## License
-
-MIT
